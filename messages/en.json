@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "siteName": "Mexpeditions",
+    "siteDescription": "Authentic tours and expeditions across Mexico — discover ruins, cenotes, beaches, and traditions state by state.",
+    "titleTemplate": "{title} | Mexpeditions"
+  },
+  "nav": {
+    "home": "Home",
+    "destinations": "Destinations",
+    "tours": "Tours",
+    "attractions": "Attractions",
+    "howItWorks": "How it works",
+    "whyUs": "Why us",
+    "blog": "Blog",
+    "guides": "Guides",
+    "about": "About",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "becomePartner": "For operators"
+  },
+  "home": {
+    "metaTitle": "Mexpeditions — Tours and Expeditions across Mexico",
+    "metaDescription": "Explore Mexico state by state. Curated tours, ancient ruins, cenotes, and authentic experiences from Yucatán to Oaxaca.",
+    "heroEyebrow": "Land of the feathered serpent",
+    "heroTitle": "Discover Mexico,\nstate by state",
+    "heroSubtitle": "An editorial guide to the cenotes, ruins, beaches and traditions that define each region.",
+    "heroCta": "Explore destinations",
+    "statesEyebrow": "States of Mexico",
+    "statesTitle": "Where do you want to go?",
+    "statesSubtitle": "From the Caribbean coast to the Sierra Madre — pick a state to see its tours and attractions.",
+    "howItWorksEyebrow": "How it works",
+    "howItWorksTitle": "Curated by us. Operated by locals.",
+    "howItWorksSubtitle": "We connect international travelers with vetted Mexican tour operators. No hidden fees, no scripts — just real experiences.",
+    "whyUsEyebrow": "Why Mexpeditions",
+    "whyUsTitle": "Built for travelers who want depth, not packages.",
+    "newsletterTitle": "Get a monthly guide in your inbox.",
+    "newsletterSubtitle": "One curated email per month — hidden gems, seasonal tips, no spam.",
+    "newsletterCta": "Subscribe"
+  },
+  "destinations": {
+    "metaTitle": "Destinations across Mexico",
+    "metaDescription": "Browse every Mexican state. Each destination unfolds with its featured tours, key attractions, and travel notes.",
+    "title": "Destinations",
+    "subtitle": "32 states. One country with many worlds inside.",
+    "toursCount": "{count, plural, =0 {No tours yet} =1 {# tour} other {# tours}}",
+    "attractionsCount": "{count, plural, =0 {No attractions yet} =1 {# attraction} other {# attractions}}",
+    "explore": "Explore"
+  },
+  "stateDetail": {
+    "toursTitle": "Tours in {state}",
+    "toursSubtitle": "Curated experiences for travelers who want depth, not just photos.",
+    "attractionsTitle": "Attractions in {state}",
+    "attractionsSubtitle": "The places, ruins, and natural wonders that define this region.",
+    "noTours": "Tours for this state are coming soon.",
+    "noAttractions": "Attractions for this state are coming soon.",
+    "viewAllTours": "View all tours",
+    "ourTop10Title": "Our top 10",
+    "ourTop10Subtitle": "The 10 Mexican states we recommend first to anyone discovering the country.",
+    "trendingTitle": "Trending right now",
+    "trendingSubtitle": "Rising destinations and the season's editor favorites."
+  },
+  "toursIndex": {
+    "metaTitle": "All Tours — Mexpeditions",
+    "metaDescription": "Browse every curated tour across Mexico. Filter by state, category, or duration.",
+    "title": "All tours",
+    "subtitle": "Every experience is vetted by our editorial team. Operated by trusted local partners.",
+    "filterByState": "Filter by state",
+    "filterByCategory": "Filter by category",
+    "all": "All",
+    "noResults": "No tours match your filters."
+  },
+  "attractionsIndex": {
+    "metaTitle": "Attractions across Mexico",
+    "metaDescription": "Ancient ruins, natural wonders, sacred sites, and iconic landmarks across all 32 Mexican states.",
+    "title": "Attractions",
+    "subtitle": "Ruins, cenotes, beaches, museums and natural wonders — sorted by what matters."
+  },
+  "tour": {
+    "duration": "Duration",
+    "groupSize": "Group size",
+    "difficulty": "Difficulty",
+    "meetingPoint": "Meeting point",
+    "includedTitle": "What's included",
+    "notIncludedTitle": "What's not included",
+    "itineraryTitle": "Itinerary",
+    "reviewsTitle": "What travelers say",
+    "noReviews": "Be the first to review this tour.",
+    "verifiedOperator": "Verified operator",
+    "verifiedOperatorTooltip": "This tour is run by a Mexpeditions-vetted local operator.",
+    "relatedTitle": "More tours in {state}",
+    "askExpert": "Talk to an expert",
+    "askExpertDesc": "Get personal advice before you book."
+  },
+  "attraction": {
+    "highlightsTitle": "Highlights",
+    "openingHours": "Opening hours",
+    "bestTime": "Best time to visit",
+    "location": "Location",
+    "relatedTitle": "More to see in {state}"
+  },
+  "howItWorks": {
+    "metaTitle": "How Mexpeditions works",
+    "metaDescription": "We curate, you book, locals deliver. A simple, transparent marketplace for authentic Mexico.",
+    "title": "How it works",
+    "subtitle": "A transparent marketplace between curious travelers and trusted local operators.",
+    "step1Title": "We curate",
+    "step1Desc": "Every tour and operator is hand-vetted by our editorial team — for safety, authenticity, and quality.",
+    "step2Title": "You book",
+    "step2Desc": "Pay once, in your currency, through our secure checkout. No hidden fees. Flexible cancellation.",
+    "step3Title": "Locals deliver",
+    "step3Desc": "Your operator meets you on the ground — owners, biologists, archeologists, native guides. The people who know.",
+    "step4Title": "We support",
+    "step4Desc": "If anything goes sideways, our team is one WhatsApp message away — in English and Spanish, 7 days a week."
+  },
+  "whyUs": {
+    "metaTitle": "Why choose Mexpeditions",
+    "metaDescription": "Curated by Mexicans, operated by locals. The depth of editorial travel — without the markup of mass marketplaces.",
+    "title": "Why Mexpeditions",
+    "subtitle": "We exist because mass marketplaces lose the soul of a place.",
+    "p1Title": "Editorial curation",
+    "p1Desc": "Our team rejects most operators that apply. What you see is what survived our filter.",
+    "p2Title": "Fair pricing",
+    "p2Desc": "We don't double-list, surge-price, or hide service fees. The price you see is the price you pay.",
+    "p3Title": "Local first",
+    "p3Desc": "We work with native-owned, community-based, and small-team operators — not chains.",
+    "p4Title": "Bilingual support",
+    "p4Desc": "English and Spanish, 7 days a week. Real humans on WhatsApp, not chatbots."
+  },
+  "faq": {
+    "metaTitle": "Frequently Asked Questions",
+    "metaDescription": "Booking, cancellations, payment, group sizes, languages — all the answers in one place.",
+    "title": "Frequently asked questions",
+    "subtitle": "If you can't find your answer here, message us — we reply within hours."
+  },
+  "becomePartner": {
+    "metaTitle": "For tour operators — Apply to Mexpeditions",
+    "metaDescription": "Are you a Mexican tour operator with unique experiences? Apply to be listed on Mexpeditions.",
+    "title": "Become a partner",
+    "subtitle": "We work with vetted Mexican operators who run authentic, ethical experiences. If that's you, we'd love to talk.",
+    "criteriaTitle": "What we look for",
+    "criteria1": "Mexican-owned or community-based",
+    "criteria2": "At least 2 years operating",
+    "criteria3": "Real reviews from real travelers",
+    "criteria4": "Safety certifications when relevant",
+    "criteria5": "Bilingual or English-speaking staff",
+    "applyTitle": "Apply",
+    "applySubtitle": "Tell us about your operation. We respond to every application within one week."
+  },
+  "blog": {
+    "metaTitle": "The Mexpeditions journal",
+    "metaDescription": "Editorial stories from across Mexico — hidden gems, cultural deep dives, seasonal guides.",
+    "title": "Journal",
+    "subtitle": "Stories, guides and field notes from our editorial team and local partners."
+  },
+  "guides": {
+    "metaTitle": "Travel Guides — Mexico",
+    "metaDescription": "Curated itineraries and travel guides for every region of Mexico.",
+    "title": "Guides",
+    "subtitle": "Itineraries we'd give to a friend visiting Mexico for the first time."
+  },
+  "about": {
+    "metaTitle": "About Mexpeditions",
+    "metaDescription": "We curate authentic experiences across every Mexican state — beyond tourist clichés.",
+    "title": "About Mexpeditions",
+    "subtitle": "Mexico, told by Mexicans."
+  },
+  "contact": {
+    "metaTitle": "Contact Mexpeditions",
+    "metaDescription": "Get in touch — questions about tours, custom itineraries, or partnerships.",
+    "title": "Contact",
+    "subtitle": "We respond within 24 hours.",
+    "name": "Full name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send message",
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "legal": {
+    "cancellationTitle": "Cancellation policy",
+    "cancellationSubtitle": "Clear, fair, and consistent across all our partners.",
+    "termsTitle": "Terms of Service",
+    "termsSubtitle": "The rules of using Mexpeditions.",
+    "privacyTitle": "Privacy Policy",
+    "privacySubtitle": "How we collect, use, and protect your data.",
+    "lastUpdated": "Last updated"
+  },
+  "footer": {
+    "tagline": "Authentic Mexico, curated.",
+    "exploreTitle": "Explore",
+    "companyTitle": "Company",
+    "supportTitle": "Support",
+    "legalTitle": "Legal",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cancellation": "Cancellation",
+    "newsletter": "Newsletter"
+  },
+  "common": {
+    "backToHome": "Back to home",
+    "loading": "Loading...",
+    "comingSoon": "Coming soon",
+    "viewMore": "View more",
+    "readMore": "Read more"
+  }
+}

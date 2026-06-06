@@ -1,0 +1,60 @@
+.section {
+  padding-block: var(--space-24);
+  background-color: var(--color-bg);
+  border-top: 1px solid var(--color-line);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-width: 720px;
+  margin-bottom: var(--space-16);
+}
+
+.eyebrow {
+  font-size: var(--text-xs);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  font-weight: 500;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-10);
+  margin-bottom: var(--space-12);
+}
+
+.pillar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.pillarTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.pillarDesc {
+  font-size: var(--text-base);
+  color: var(--color-muted);
+  line-height: 1.55;
+}
+
+.cta { display: flex; }
+
+@media (min-width: 768px) {
+  .grid { grid-template-columns: repeat(2, 1fr); gap: var(--space-12) var(--space-10); }
+}

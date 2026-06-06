@@ -1,0 +1,27 @@
+.wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.btn {
+  color: rgba(42, 31, 18, 0.6);
+  transition: color var(--transition-fast);
+  padding: var(--space-1) var(--space-2);
+  text-shadow: 0 1px 0 rgba(255, 248, 230, 0.7);
+}
+
+.btn:hover {
+  color: #2a1f12;
+}
+
+.active {
+  color: var(--color-primary);
+}
+
+.sep {
+  color: rgba(42, 31, 18, 0.35);
+}

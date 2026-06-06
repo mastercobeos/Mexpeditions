@@ -1,0 +1,12 @@
+{
+  "name": "Mexpeditions",
+  "short_name": "Mexpeditions",
+  "description": "Authentic tours and expeditions across Mexico.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAF7",
+  "theme_color": "#1B3A2F",
+  "icons": [
+    { "src": "/favicon.ico", "sizes": "any", "type": "image/x-icon" }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "siteName": "Mexpeditions",
+    "siteDescription": "Tours y expediciones auténticas por todo México — descubre ruinas, cenotes, playas y tradiciones estado por estado.",
+    "titleTemplate": "{title} | Mexpeditions"
+  },
+  "nav": {
+    "home": "Inicio",
+    "destinations": "Destinos",
+    "tours": "Tours",
+    "attractions": "Atracciones",
+    "howItWorks": "Cómo funciona",
+    "whyUs": "Por qué nosotros",
+    "blog": "Blog",
+    "guides": "Guías",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "faq": "Preguntas",
+    "becomePartner": "Para operadores"
+  },
+  "home": {
+    "metaTitle": "Mexpeditions — Tours y Expediciones por México",
+    "metaDescription": "Explora México estado por estado. Tours curados, ruinas ancestrales, cenotes y experiencias auténticas desde Yucatán hasta Oaxaca.",
+    "heroEyebrow": "Tierra de la serpiente emplumada",
+    "heroTitle": "Descubre México,\nestado por estado",
+    "heroSubtitle": "Una guía editorial de los cenotes, ruinas, playas y tradiciones que definen cada región.",
+    "heroCta": "Explorar destinos",
+    "statesEyebrow": "Estados de México",
+    "statesTitle": "¿A dónde quieres ir?",
+    "statesSubtitle": "Desde la costa caribeña hasta la Sierra Madre — elige un estado y descubre sus tours y atracciones.",
+    "howItWorksEyebrow": "Cómo funciona",
+    "howItWorksTitle": "Curado por nosotros. Operado por locales.",
+    "howItWorksSubtitle": "Conectamos viajeros internacionales con operadores mexicanos verificados. Sin sorpresas en el precio, sin guiones — solo experiencias reales.",
+    "whyUsEyebrow": "Por qué Mexpeditions",
+    "whyUsTitle": "Hecho para viajeros que buscan profundidad, no paquetes.",
+    "newsletterTitle": "Recibe una guía mensual en tu correo.",
+    "newsletterSubtitle": "Un correo curado al mes — joyas escondidas, tips de temporada, cero spam.",
+    "newsletterCta": "Suscribirme"
+  },
+  "destinations": {
+    "metaTitle": "Destinos de México",
+    "metaDescription": "Recorre los 32 estados. Cada destino abre sus tours destacados, atracciones clave y notas de viaje.",
+    "title": "Destinos",
+    "subtitle": "32 estados. Un solo país con muchos mundos adentro.",
+    "toursCount": "{count, plural, =0 {Sin tours aún} =1 {# tour} other {# tours}}",
+    "attractionsCount": "{count, plural, =0 {Sin atracciones aún} =1 {# atracción} other {# atracciones}}",
+    "explore": "Explorar"
+  },
+  "stateDetail": {
+    "toursTitle": "Tours en {state}",
+    "toursSubtitle": "Experiencias curadas para viajeros que buscan profundidad, no solo fotos.",
+    "attractionsTitle": "Atracciones en {state}",
+    "attractionsSubtitle": "Los lugares, ruinas y maravillas naturales que definen esta región.",
+    "noTours": "Los tours para este estado estarán disponibles pronto.",
+    "noAttractions": "Las atracciones de este estado estarán disponibles pronto.",
+    "viewAllTours": "Ver todos los tours",
+    "ourTop10Title": "Nuestro top 10",
+    "ourTop10Subtitle": "Los 10 estados que más recomendamos a quien apenas descubre México.",
+    "trendingTitle": "Top 10 del momento",
+    "trendingSubtitle": "Los estados con más fuerza ahora mismo — apuestas emergentes y favoritas del año."
+  },
+  "toursIndex": {
+    "metaTitle": "Todos los Tours — Mexpeditions",
+    "metaDescription": "Explora todos los tours curados de México. Filtra por estado, categoría o duración.",
+    "title": "Todos los tours",
+    "subtitle": "Cada experiencia es verificada por nuestro equipo editorial. Operada por socios locales de confianza.",
+    "filterByState": "Filtrar por estado",
+    "filterByCategory": "Filtrar por categoría",
+    "all": "Todos",
+    "noResults": "Ningún tour coincide con tus filtros."
+  },
+  "attractionsIndex": {
+    "metaTitle": "Atracciones de México",
+    "metaDescription": "Ruinas ancestrales, maravillas naturales, sitios sagrados y lugares icónicos en los 32 estados.",
+    "title": "Atracciones",
+    "subtitle": "Ruinas, cenotes, playas, museos y maravillas naturales — ordenados por lo que importa."
+  },
+  "tour": {
+    "duration": "Duración",
+    "groupSize": "Tamaño del grupo",
+    "difficulty": "Dificultad",
+    "meetingPoint": "Punto de encuentro",
+    "includedTitle": "Qué incluye",
+    "notIncludedTitle": "Qué no incluye",
+    "itineraryTitle": "Itinerario",
+    "reviewsTitle": "Lo que dicen los viajeros",
+    "noReviews": "Sé el primero en reseñar este tour.",
+    "verifiedOperator": "Operador verificado",
+    "verifiedOperatorTooltip": "Este tour es operado por un socio local verificado por Mexpeditions.",
+    "relatedTitle": "Más tours en {state}",
+    "askExpert": "Habla con un experto",
+    "askExpertDesc": "Asesoría personalizada antes de reservar."
+  },
+  "attraction": {
+    "highlightsTitle": "Destacados",
+    "openingHours": "Horarios",
+    "bestTime": "Mejor época para visitar",
+    "location": "Ubicación",
+    "relatedTitle": "Más para ver en {state}"
+  },
+  "howItWorks": {
+    "metaTitle": "Cómo funciona Mexpeditions",
+    "metaDescription": "Nosotros curamos, tú reservas, los locales operan. Un marketplace transparente para el México auténtico.",
+    "title": "Cómo funciona",
+    "subtitle": "Un marketplace transparente entre viajeros curiosos y operadores locales de confianza.",
+    "step1Title": "Nosotros curamos",
+    "step1Desc": "Cada tour y operador es verificado por nuestro equipo editorial — por seguridad, autenticidad y calidad.",
+    "step2Title": "Tú reservas",
+    "step2Desc": "Paga una sola vez, en tu moneda, con nuestro checkout seguro. Sin sorpresas. Cancelación flexible.",
+    "step3Title": "Los locales operan",
+    "step3Desc": "Tu operador te recibe en el sitio — dueños, biólogos, arqueólogos, guías nativos. La gente que sabe.",
+    "step4Title": "Nosotros apoyamos",
+    "step4Desc": "Si algo sale mal, nuestro equipo está a un WhatsApp — en inglés y español, los 7 días de la semana."
+  },
+  "whyUs": {
+    "metaTitle": "Por qué elegir Mexpeditions",
+    "metaDescription": "Curado por mexicanos, operado por locales. La profundidad del viaje editorial — sin el markup de los marketplaces masivos.",
+    "title": "Por qué Mexpeditions",
+    "subtitle": "Existimos porque los marketplaces masivos pierden el alma de un lugar.",
+    "p1Title": "Curaduría editorial",
+    "p1Desc": "Nuestro equipo rechaza a la mayoría de operadores que aplican. Lo que ves aquí pasó nuestro filtro.",
+    "p2Title": "Precio justo",
+    "p2Desc": "No duplicamos listados, no aplicamos surge pricing, no escondemos cargos. El precio que ves es el que pagas.",
+    "p3Title": "Locales primero",
+    "p3Desc": "Trabajamos con operadores mexicanos, comunidades originarias y equipos pequeños — no con cadenas.",
+    "p4Title": "Soporte bilingüe",
+    "p4Desc": "Inglés y español, los 7 días. Humanos reales en WhatsApp, no chatbots."
+  },
+  "faq": {
+    "metaTitle": "Preguntas Frecuentes",
+    "metaDescription": "Reservas, cancelaciones, pago, tamaño de grupos, idiomas — todas las respuestas en un solo lugar.",
+    "title": "Preguntas frecuentes",
+    "subtitle": "Si no encuentras tu respuesta aquí, escríbenos — respondemos en horas."
+  },
+  "becomePartner": {
+    "metaTitle": "Para operadores — Aplica a Mexpeditions",
+    "metaDescription": "¿Eres un operador turístico mexicano con experiencias únicas? Aplica para ser parte de Mexpeditions.",
+    "title": "Sé nuestro socio",
+    "subtitle": "Trabajamos con operadores mexicanos verificados que ofrecen experiencias auténticas y éticas. Si ese eres tú, hablemos.",
+    "criteriaTitle": "Qué buscamos",
+    "criteria1": "Propiedad mexicana o de base comunitaria",
+    "criteria2": "Al menos 2 años operando",
+    "criteria3": "Reseñas reales de viajeros reales",
+    "criteria4": "Certificaciones de seguridad cuando aplican",
+    "criteria5": "Personal bilingüe o que hable inglés",
+    "applyTitle": "Aplicar",
+    "applySubtitle": "Cuéntanos sobre tu operación. Respondemos a cada aplicación en una semana."
+  },
+  "blog": {
+    "metaTitle": "El diario de Mexpeditions",
+    "metaDescription": "Historias editoriales desde todo México — joyas escondidas, inmersiones culturales, guías de temporada.",
+    "title": "Diario",
+    "subtitle": "Historias, guías y notas de campo de nuestro equipo editorial y socios locales."
+  },
+  "guides": {
+    "metaTitle": "Guías de viaje — México",
+    "metaDescription": "Itinerarios curados y guías de viaje para cada región de México.",
+    "title": "Guías",
+    "subtitle": "Itinerarios que le daríamos a un amigo visitando México por primera vez."
+  },
+  "about": {
+    "metaTitle": "Sobre Mexpeditions",
+    "metaDescription": "Curamos experiencias auténticas en cada estado mexicano — más allá de los clichés turísticos.",
+    "title": "Sobre Mexpeditions",
+    "subtitle": "México, contado por mexicanos."
+  },
+  "contact": {
+    "metaTitle": "Contacta Mexpeditions",
+    "metaDescription": "Escríbenos — preguntas sobre tours, itinerarios a medida o colaboraciones.",
+    "title": "Contacto",
+    "subtitle": "Respondemos en menos de 24 horas.",
+    "name": "Nombre completo",
+    "email": "Correo",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "send": "Enviar mensaje",
+    "whatsapp": "Chatear por WhatsApp"
+  },
+  "legal": {
+    "cancellationTitle": "Política de cancelación",
+    "cancellationSubtitle": "Clara, justa y consistente en todos nuestros socios.",
+    "termsTitle": "Términos de Servicio",
+    "termsSubtitle": "Las reglas para usar Mexpeditions.",
+    "privacyTitle": "Política de Privacidad",
+    "privacySubtitle": "Cómo recopilamos, usamos y protegemos tus datos.",
+    "lastUpdated": "Última actualización"
+  },
+  "footer": {
+    "tagline": "México auténtico, curado.",
+    "exploreTitle": "Explora",
+    "companyTitle": "Empresa",
+    "supportTitle": "Soporte",
+    "legalTitle": "Legal",
+    "rights": "Todos los derechos reservados.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "cancellation": "Cancelación",
+    "newsletter": "Newsletter"
+  },
+  "common": {
+    "backToHome": "Volver al inicio",
+    "loading": "Cargando...",
+    "comingSoon": "Próximamente",
+    "viewMore": "Ver más",
+    "readMore": "Leer más"
+  }
+}

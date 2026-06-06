@@ -1,0 +1,181 @@
+.hero {
+  position: relative;
+  height: clamp(420px, 65vh, 600px);
+  overflow: hidden;
+  background-color: var(--color-primary);
+  isolation: isolate;
+  margin-top: calc(var(--header-height) * -1);
+}
+
+.heroImage { object-fit: cover; z-index: 0; }
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(20, 30, 25, 0.2) 0%, rgba(20, 30, 25, 0.7) 100%);
+  z-index: 1;
+}
+
+.heroInner {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: var(--space-12);
+  color: var(--color-bg);
+}
+
+.crumb {
+  font-size: var(--text-xs);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  font-weight: 500;
+  margin-bottom: var(--space-3);
+}
+
+.crumb:hover { color: var(--color-accent-soft); }
+
+.heroTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: var(--color-bg);
+  line-height: 1.05;
+}
+
+.heroSubtitle {
+  font-size: var(--text-lg);
+  color: rgba(250, 250, 247, 0.85);
+  margin-top: var(--space-3);
+  max-width: 56ch;
+}
+
+.body {
+  padding-block: var(--space-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.verifiedBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  align-self: flex-start;
+  padding: var(--space-1) var(--space-3);
+  background-color: rgba(27, 58, 47, 0.06);
+  color: var(--color-primary);
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.reviewsBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.reviewsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+.noReviews {
+  font-size: var(--text-base);
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+@media (min-width: 768px) {
+  .reviewsGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+.meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: var(--space-6);
+  padding: var(--space-6) 0;
+  border-top: 1px solid var(--color-line);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.metaItem dt {
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  font-weight: 500;
+  margin-bottom: var(--space-1);
+}
+
+.metaItem dd {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  color: var(--color-text);
+}
+
+.capitalize { text-transform: capitalize; }
+
+.prose {
+  font-size: var(--text-lg);
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+.prose p { margin-bottom: var(--space-4); }
+
+.listBlock { display: flex; flex-direction: column; gap: var(--space-4); }
+
+.listTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-left: var(--space-5);
+  list-style: disc;
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+.itinerary {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.itineraryStep {
+  padding-left: var(--space-6);
+  border-left: 2px solid var(--color-accent);
+}
+
+.itineraryTime {
+  display: block;
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  font-weight: 500;
+  margin-bottom: var(--space-1);
+}
+
+.itineraryHeading {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  margin-bottom: var(--space-2);
+}

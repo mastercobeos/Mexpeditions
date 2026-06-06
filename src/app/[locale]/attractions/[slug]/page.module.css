@@ -1,0 +1,107 @@
+.hero {
+  position: relative;
+  height: clamp(420px, 65vh, 600px);
+  overflow: hidden;
+  background-color: var(--color-primary);
+  isolation: isolate;
+  margin-top: calc(var(--header-height) * -1);
+}
+
+.heroImage { object-fit: cover; z-index: 0; }
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(20, 30, 25, 0.2) 0%, rgba(20, 30, 25, 0.7) 100%);
+  z-index: 1;
+}
+
+.heroInner {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: var(--space-12);
+  color: var(--color-bg);
+}
+
+.crumb {
+  font-size: var(--text-xs);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  font-weight: 500;
+  margin-bottom: var(--space-3);
+}
+
+.crumb:hover { color: var(--color-accent-soft); }
+
+.heroTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: var(--color-bg);
+  line-height: 1.05;
+}
+
+.heroSubtitle {
+  font-size: var(--text-lg);
+  color: rgba(250, 250, 247, 0.85);
+  margin-top: var(--space-3);
+  max-width: 56ch;
+}
+
+.body {
+  padding-block: var(--space-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.prose { font-size: var(--text-lg); line-height: 1.7; color: var(--color-text); }
+.prose p { margin-bottom: var(--space-4); }
+
+.block { display: flex; flex-direction: column; gap: var(--space-4); }
+
+.blockTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-left: var(--space-5);
+  list-style: disc;
+  line-height: 1.6;
+}
+
+.meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-6);
+  padding: var(--space-6) 0;
+  border-top: 1px solid var(--color-line);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.metaItem dt {
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  font-weight: 500;
+  margin-bottom: var(--space-1);
+}
+
+.metaItem dd {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  color: var(--color-text);
+}

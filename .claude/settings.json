@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd //c \"taskkill /PID 19672 /F\")",
+      "Bash(cmd //c \"taskkill /PID 24208 /F\")",
+      "Bash(cmd //c \"taskkill /PID 2720 /F\")"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mexpeditions",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@portabletext/react": "^3.2.4",
+    "@sanity/client": "^7.21.0",
+    "@sanity/image-url": "^2.1.1",
+    "@sanity/vision": "^5.20.0",
+    "clsx": "^2.1.1",
+    "dotenv": "^17.4.2",
+    "lucide-react": "^0.469.0",
+    "next": "16.2.3",
+    "next-intl": "^4.9.1",
+    "next-sanity": "^12.2.2",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "sanity": "^5.20.0",
+    "styled-components": "^6.1.13"
+  }
+}
